@@ -1,0 +1,6 @@
+# Dependências do NEXO Stock Intelligence
+streamlit>=1.36,<2.0
+pandas>=2.1,<4.0
+openpyxl>=3.1,<4.0
+reportlab>=4.0,<5.0
+xlrd>=2.0,<3.0  # suporte a planilhas .xls legadas
