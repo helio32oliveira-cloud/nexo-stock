@@ -25,7 +25,7 @@ from core.ingestion import (
     IngestionResult,
 )
 
-st.set_page_config(page_title="NEXO Stock Intelligence", page_icon="📦", layout="wide")
+st.set_page_config(page_title="NEXO Stock Intelligence", page_icon="icone_nexo.png", layout="wide")
 
 st.markdown("""
 <style>
